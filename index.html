@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matěj Hejčl</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css">
+
+    <style>
+        @media screen and (min-width: 1000px) {
+            .mega-menu {
+                width: 1000px;
+                left: -50%;
+                transform: translateX(-50%) translateY(4px) !important;
+            }
+        }
+
+
+    </style>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body class="container-fluid p-0">
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold">Matěj Hejčl</a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMegaMenu"
+                    aria-controls="navbarMegaMenu" aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMegaMenu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a href="#" class="nav-link px-3 text-white">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link px-3 dropdown-toggle text-white"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            Tutorials
+                        </a>
+
+                        <ul class="dropdown-menu mega-menu dropdown-menu-dark p-3">
+
+                            <div class="row">
+
+                                <div class="col-md-4">
+                                    <h6 class="dropdown-header">Frontend Dev Tutorials</h6>
+                                    <a class="dropdown-item" href="#">HTML Tutorials</a>
+                                    <a class="dropdown-item" href="#">CSS Tutorials</a>
+                                    <a class="dropdown-item" href="#">JavaScript Tutorials</a>
+                                    <a class="dropdown-item" href="#">Ajax Tutorials</a>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <h6 class="dropdown-header">Backend Dev Tutorials</h6>
+                                    <a class="dropdown-item" href="#">PHP Tutorials</a>
+                                    <a class="dropdown-item" href="#">Python Tutorials</a>
+                                    <a class="dropdown-item" href="#">Java Tutorials</a>
+                                    <a class="dropdown-item" href="#">C/C++ Tutorials</a>
+                                    <a class="dropdown-item" href="#">SQL Tutorials</a>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <h6 class="dropdown-header">Frameworks</h6>
+                                    <a class="dropdown-item" href="#">Node.js Tutorials</a>
+                                    <a class="dropdown-item" href="#">React.js Tutorials</a>
+                                    <a class="dropdown-item" href="#">Vue.js Tutorials</a>
+                                    <a class="dropdown-item" href="#">Bootstrap Tutorials</a>
+                                    <a class="dropdown-item" href="#">Tailwind Tutorials</a>
+                                </div>
+
+                            </div>
+
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#" class="nav-link px-3 text-white">About us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#" class="nav-link px-3 text-white">Contact us</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="py-5 text-center container">
+        <div class="col-lg-6 col-md-8 mx-auto">
+            <h2 class="fw-bold">Moje skvělé megamenu</h2>
+        </div>
+    </section>
+</main>
+
+<!-- Bootstrap JS (nutné pro dropdown a mobilní menu) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
